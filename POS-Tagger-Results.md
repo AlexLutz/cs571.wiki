@@ -10,5 +10,3 @@ with average: 95.37%
 without average: 94.74%
 
 Averaging within perceptrons helps to avoid overfitting the data which can explain why the averaged perceptron had a higher accuracy than its non-averaged counterpart.  For why it has a higher accuracy than the perceptron, I can only guess that it is because each feature needed to be weighed equally instead of weighing the less used features more.
-
-As it can be seen, The highest result was from the averaged perceptron although the non-averaged AdaGrad was quite close in percentage.  
