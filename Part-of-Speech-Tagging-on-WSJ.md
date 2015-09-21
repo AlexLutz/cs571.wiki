@@ -1,7 +1,7 @@
 #Overall Results
 
 The most accurate percentage I got was using the Adadelta which got 97.19%.  
-
+Lowering the feature and label cutoffs both to 4 did result in a higher score of 97.20%.
 
 Base line: Collecting lexicons:
 
