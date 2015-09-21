@@ -1,104 +1,36 @@
 #Overall Results
 
-  0: 93.91
-  1: 95.74
-  2: 96.57
-  3: 96.88
-  4: 97.02
-  5: 97.08
-  6: 97.15
-  7: 97.18
-  8: 97.19
-  9: 97.20
- 10: 97.21
- 11: 97.20
- 12: 97.19
- 13: 97.21
- 14: 97.23
- 15: 97.22
- 16: 97.20
- 17: 97.21
- 18: 97.20
- 19: 97.17
- 20: 97.17
- 21: 97.18
- 22: 97.17
- 23: 97.16
- 24: 97.19
- 25: 97.19
- 26: 97.16
- 27: 97.16
- 28: 97.13
- 29: 97.14
- 30: 97.15
- 31: 97.13
- 32: 97.13
- 33: 97.12
- 34: 97.10
- 35: 97.10
- 36: 97.08
- 37: 97.07
- 38: 97.07
- 39: 97.05
- 40: 97.05
- 41: 97.04
- 42: 97.04
- 43: 97.06
- 44: 97.07
- 45: 97.04
- 46: 97.06
- 47: 97.02
- 48: 97.04
- 49: 97.02
- 50: 97.05
- 51: 97.03
- 52: 97.03
- 53: 97.01
- 54: 96.98
- 55: 96.96
- 56: 96.98
- 57: 96.97
- 58: 96.98
- 59: 96.97
- 60: 96.97
- 61: 96.98
- 62: 96.93
- 63: 96.92
- 64: 96.99
- 65: 96.96
- 66: 96.96
- 67: 96.93
- 68: 96.96
- 69: 96.95
- 70: 96.96
- 71: 96.94
- 72: 96.96
- 73: 96.99
- 74: 96.95
- 75: 96.97
- 76: 96.96
- 77: 96.97
- 78: 96.95
- 79: 96.95
- 80: 96.94
- 81: 96.93
- 82: 96.93
- 83: 96.89
- 84: 96.92
- 85: 96.94
- 86: 96.93
- 87: 96.93
- 88: 96.91
- 89: 96.94
- 90: 96.95
- 91: 96.93
- 92: 96.94
- 93: 96.93
- 94: 96.94
- 95: 96.96
- 96: 96.98
- 97: 96.95
- 98: 96.96
- 99: 96.95
+The most accurate percentage I got was using the Adadelta which got 97.19%.  
 
-The highest accuracy reported by the tagger is 97.23%
+Base line: Collecting lexicons:
+
+# of ambiguity classes: 38207
+Training: 0
+
+AdaDelta: batch ratio = 0.1, average = false, learning rate = 0.01, decaying rate = 0.4, bias = 0.0
+
+# of instances: 912344
+# of labels : 45
+# of features : 275649 1: 96.24 2: 96.86 3: 97.05 4: 97.12 5: 97.14 6: 97.17 7: 97.19
+Training: 1
+
+AdaDelta: batch ratio = 0.1, average = false, learning rate = 0.01, decaying rate = 0.4, bias = 0.0
+
+# of instances: 912344
+# of labels : 45
+# of features : 276253 1: 97.18 2: 97.19
+Training: 2
+
+AdaDelta: batch ratio = 0.1, average = false, learning rate = 0.01, decaying rate = 0.4, bias = 0.0
+
+# of instances: 912344
+# of labels : 45
+# of features : 276288 1: 97.18 2: 97.19
+Training: 3
+
+AdaDelta: batch ratio = 0.1, average = false, learning rate = 0.01, decaying rate = 0.4, bias = 0.0
+
+# of instances: 912344
+# of labels : 45
+# of features : 276324 1: 97.16 2: 97.16 3: 97.17
+Final score: 97.19
