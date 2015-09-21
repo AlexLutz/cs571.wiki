@@ -2,6 +2,7 @@
 
 The most accurate percentage I got was using the Adadelta which got 97.19%.  
 
+##
 Base line: Collecting lexicons:
 
 # of ambiguity classes: 38207
