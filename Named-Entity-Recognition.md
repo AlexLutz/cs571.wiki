@@ -1,4 +1,4 @@
-    
+```
 public double getF1(NERNode[] gold, NERNode[] sys)
 {
     int correct = 0, prediction = 0, total = 0;
@@ -20,3 +20,4 @@ public double getF1(NERNode[] gold, NERNode[] sys)
     double recall = correct / prediction;
     return 2d * precision * recall / (precision + recall);
 }
+```
